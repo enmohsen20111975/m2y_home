@@ -1,0 +1,10 @@
+# ads.txt — m2y.net (M2Y Developers)
+#
+# Authorized Digital Sellers file. No monetization partner is enabled yet,
+# so this file intentionally contains NO seller entries (comments only).
+#
+# When a partner is enabled, either:
+#   1) add the entry here in the standard format, e.g.:
+#        partnerdomain.com, PUB-XXXXXX, DIRECT
+#   2) or wire an env hook: set NEXT_PUBLIC_ADS_TXT at build time and serve
+#      its content from an app route — keep any publisher IDs out of git.
