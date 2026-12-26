@@ -1,9 +1,31 @@
+# M2Y Developers — m2y.net official brand portal
+# Search engines
 User-agent: Googlebot
 Allow: /
 
 User-agent: Bingbot
 Allow: /
 
+# AI discovery & citation crawlers (we WANT accurate AI citations)
+User-agent: GPTBot
+Allow: /
+
+User-agent: OAI-SearchBot
+Allow: /
+
+User-agent: ClaudeBot
+Allow: /
+
+User-agent: PerplexityBot
+Allow: /
+
+User-agent: Google-Extended
+Allow: /
+
+User-agent: Applebot-Extended
+Allow: /
+
+# Social preview bots
 User-agent: Twitterbot
 Allow: /
 
@@ -12,3 +34,5 @@ Allow: /
 
 User-agent: *
 Allow: /
+
+Sitemap: https://m2y.net/sitemap.xml

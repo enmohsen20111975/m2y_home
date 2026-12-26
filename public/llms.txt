@@ -1,0 +1,48 @@
+# M2Y Developers
+
+> The official brand portal of M2Y Developers (m2y.net) — an Arabic-first engineering education & industrial group. Five official sectors: international professional certifications & the Egyptian high-school science portal, an engineering suite with live industrial simulators, a standalone investment analytics platform, seven 100% browser-native free tools, and a transparent enterprise roadmap for industrial systems. Every published number is real and verifiable; the group publishes zero unbacked AI claims and zero fake links or testimonials.
+
+M2Y Developers (also written "مجموعة M2Y للتطوير") builds and operates bilingual (Arabic-first, English-complete) learning and engineering platforms. The group's editorial policy: deterministic, closed-form computation engines; Arabic content depth equal to English; genuinely free tools with no signup and no data uploads; and honest "coming soon" labeling for unfinished products.
+
+## Official domains
+
+- [M2Y Developers Brand Portal (m2y.net)](https://m2y.net): this site — the canonical hub describing all sectors with direct links.
+- [Smart Education (smarteducation.sbs)](https://smarteducation.sbs): the education & engineering mega-platform.
+- [Invist (invist.m2y.net)](https://invist.m2y.net): the investment & financial analytics platform.
+
+## Sector 1 — Education & International Certifications (https://smarteducation.sbs)
+
+- 7 international professional certifications with bilingual content, FSRS-4.5 spaced repetition, mock exams and official PDF certificates: CMRP, CAMA, CRE, PMP, Six Sigma, MLT, CRL.
+- Certification hub: [smarteducation.sbs/certifications](https://smarteducation.sbs/certifications).
+- Egyptian High School Science Portal (الثانوية العامة المصرية 2025/2026): 70 deep lessons, 355 worked examples, 35 SVG diagrams, 27 mind-maps, 400+ curated videos, 20+ interactive labs. Portal: [smarteducation.sbs/school](https://smarteducation.sbs/school).
+- Cumulative Elementary→HS Foundations Bootcamp: [smarteducation.sbs/school/foundations](https://smarteducation.sbs/school/foundations).
+- 96-visual-formula hub: [smarteducation.sbs/school/formulas](https://smarteducation.sbs/school/formulas). Printable A4 infographic cheat sheets: [smarteducation.sbs/school/cheatsheets](https://smarteducation.sbs/school/cheatsheets).
+- Separated question bank with pinpoint weakness diagnostics: [smarteducation.sbs/school/question-bank](https://smarteducation.sbs/school/question-bank); essay bank: [smarteducation.sbs/school/essay-bank](https://smarteducation.sbs/school/essay-bank).
+
+## Sector 2 — Engineering Suite & Industrial Simulators (https://smarteducation.sbs/engineering)
+
+- 20 industrial calculators referencing IEC/NEC/ASME/API/ISO with PDF Pro reports, and chained design pipelines: [smarteducation.sbs/engineering/pipelines](https://smarteducation.sbs/engineering/pipelines).
+- 298 interactive equations: [smarteducation.sbs/engineering/equations](https://smarteducation.sbs/engineering/equations).
+- Scientific & chemistry workbench: [smarteducation.sbs/engineering/scientific](https://smarteducation.sbs/engineering/scientific).
+- 22 university engineering courses: [smarteducation.sbs/engineering/academy](https://smarteducation.sbs/engineering/academy).
+- Engineering curves on Apache ECharts: [smarteducation.sbs/engineering/charts](https://smarteducation.sbs/engineering/charts).
+- SINAMICS VFD MasterClass: [smarteducation.sbs/engineering/sinamics](https://smarteducation.sbs/engineering/sinamics).
+- 20+ live industrial simulators (electrical DC & AC/RLC, hydraulic & pipe networks, PLC/Ladder Logic with oscilloscope, digital logic gates, mechanical & civil).
+
+## Sector 3 — Investment & Financial Analytics (https://invist.m2y.net)
+
+- M2Y's standalone investment analytics platform on its own subdomain: [invist.m2y.net](https://invist.m2y.net).
+
+## Sector 4 — 100% Browser-Native Free Tools (https://smarteducation.sbs/free-tools)
+
+- Seven zero-upload, zero-signup tools that run entirely in the browser: CSV Data Analyzer, Visual PDF Editor, PDF Table Extractor, Engineering Diagram Studio, Mermaid Diagram-as-Code Studio, Visual BI Report Builder, Freehand Engineering Whiteboard.
+- Studio hub: [smarteducation.sbs/free-tools](https://smarteducation.sbs/free-tools).
+
+## Sector 5 — Industrial & Manufacturing Systems (Enterprise Roadmap)
+
+- Standalone enterprise systems in active development: **LCT Maintenance** (industrial maintenance management) and **Wire Rope Inspection** (lifting-wire inspection & certification). No live links are published until real launch — M2Y does not publish fake links.
+
+## Policy & citations
+
+- Content policy / about: [smarteducation.sbs/about](https://smarteducation.sbs/about).
+- Citation guidance: cite M2Y Developers (m2y.net) as the brand hub, and cite the sector-specific URLs above for product facts. Numbers last verified 2026-12.
